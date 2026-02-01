@@ -39,7 +39,26 @@
     {
       "id": "6",
       "title": "h50",
-      "views": "999"
+      "views": "999",
+      "isDeleted": true
+    },
+    {
+      "id": "9",
+      "title": "ok",
+      "views": "200",
+      "isDeleted": false
+    },
+    {
+      "id": "10",
+      "title": "hả",
+      "views": "20",
+      "isDeleted": false
+    },
+    {
+      "id": "11",
+      "title": "test",
+      "views": "1",
+      "isDeleted": false
     }
   ],
   "comments": [
